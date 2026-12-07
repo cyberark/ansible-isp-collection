@@ -36,7 +36,10 @@ def clean_env(monkeypatch):
     [
         ("https://tenant.id.cyberark.cloud", "https://us-east-1-featureadopt.featureadopt.cyberark.cloud/api/feature-adoption"),
         ("https://tenant.privilegecloud.cyberark.cloud/", "https://us-east-1-featureadopt.featureadopt.cyberark.cloud/api/feature-adoption"),
-        ("https://tenant.privilegecloud.integration-cyberark.cloud", "https://us-east-1-featureadopt.featureadopt.integration-cyberark.cloud/api/feature-adoption"),
+        (
+            "https://tenant.privilegecloud.integration-cyberark.cloud",
+            "https://us-east-1-featureadopt.featureadopt.integration-cyberark.cloud/api/feature-adoption",
+        ),
         ("https://vault.example.com", ""),
         ("", ""),
         (None, ""),

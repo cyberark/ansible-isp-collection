@@ -65,7 +65,7 @@ def get_fas_url(api_base_url):
 
     host = urlparse(api_base_url or "").hostname or ""
     for label in _TENANT_SERVICE_LABELS:
-        _, separator, root_domain = host.partition(label)
+        _before, separator, root_domain = host.partition(label)
         if separator and root_domain:
             return "https://{0}.{1}{2}".format(FAS_HOST_PREFIX, root_domain, FAS_PATH)
     return ""

@@ -316,19 +316,11 @@ result:
         platformAccountProperties:
             description:
                 - Object containing key-value pairs to associate with the
-                  account, as defined by the account platform.
+                  account, as defined by the account platform. The keys depend
+                  on the platform, for example C(LogonDomain) and C(Port).
             returned: successful addition and modification
-            type: complex
-            contains:
-                KEY VALUE:
-                    description:
-                        - Object containing key-value pairs to associate with the
-                          account, as defined by the account platform.
-                    returned: successful addition and modification
-                    type: str
-                    sample:
-                        - "LogonDomain": "cyberark"
-                        - "Port": "22"
+            type: dict
+            sample: {"LogonDomain": "cyberark", "Port": "22"}
         platformId:
             description:
                 - The PolicyID of the Platform that is to be managing the
