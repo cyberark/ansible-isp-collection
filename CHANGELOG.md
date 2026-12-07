@@ -3,6 +3,7 @@
   Reporting is best effort, never affects task results, and can be disabled by setting the
   `IDSEC_DISABLE_TELEMETRY_COLLECTION` environment variable. See the README for details.
 - Removed the legacy `x-cybr-telemetry` request header (and the `telemetryHeaders` helpers) in favor of Feature Adoption reporting.
+- Changed the collection license from Apache-2.0 to GPL-3.0-or-later, to match the license headers already in the module files. The `LICENSE` file, `galaxy.yml` and README are updated.
 
 ## 1.0.8
 - Exposed validate_certs parameter for all modules

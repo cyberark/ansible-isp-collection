@@ -159,6 +159,6 @@ As Red Hat Ansible Certified Content, this collection is entitled to support thr
 
 ## License
 
-Apache License
+GNU General Public License v3.0 or later (GPL-3.0-or-later)
 
 For the full license text see [LICENSE](https://github.com/cyberark/ansible-isp-collection/blob/main/LICENSE)

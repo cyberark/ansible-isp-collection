@@ -12,7 +12,7 @@ authors:
   - "@nitsan-tzur"
   - "@compostCY"
 description: "This is a Collection of the CyberArk ISP Ansible Security Automation toolkit."
-license: [Apache-2.0]
+license: [GPL-3.0-or-later]
 tags:
   - cyberark
   - access
